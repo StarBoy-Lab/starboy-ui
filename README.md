@@ -4,6 +4,32 @@ A trimmed, generic copy of the StarBoy Lab website interface: shared UI componen
 
 This is not the full production site. Account, moderation, and operational code are not included.
 
+## Preview
+
+The sample pages use placeholder content ("Your Lab"). The holiday decorations are picked automatically from the calendar date.
+
+![Home page cycling through the default, Thanksgiving, Christmas, and New Year decorations](docs/screenshots/seasonal-themes.gif)
+
+| Home | Projects |
+| --- | --- |
+| ![Home page with the default dark theme](docs/screenshots/home-default.png) | ![Projects listing page](docs/screenshots/projects.png) |
+
+| Project detail | Update Log |
+| --- | --- |
+| ![Sample project detail page](docs/screenshots/project-detail.png) | ![Update Log page](docs/screenshots/updates.png) |
+
+### Seasonal decorations
+
+| Thanksgiving | Christmas | New Year |
+| --- | --- | --- |
+| ![Home page with Thanksgiving decorations](docs/screenshots/home-thanksgiving.png) | ![Home page with Christmas decorations](docs/screenshots/home-christmas.png) | ![Home page with New Year decorations](docs/screenshots/home-newyear.png) |
+
+### Mobile
+
+| Home | Home, Christmas | Projects |
+| --- | --- | --- |
+| ![Home page on a phone](docs/screenshots/mobile-home.png) | ![Home page on a phone with Christmas decorations](docs/screenshots/mobile-home-christmas.png) | ![Projects page on a phone](docs/screenshots/mobile-projects.png) |
+
 ## What's included
 
 - UI primitives such as containers, cards, links, pagination, and page transitions
