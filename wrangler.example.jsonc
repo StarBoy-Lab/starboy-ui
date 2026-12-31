@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "starboy-ui",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-20",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "account_id": "YOUR_CLOUDFLARE_ACCOUNT_ID",
+  "routes": [
+    { "pattern": "example.com", "custom_domain": true }
+  ]
+}
